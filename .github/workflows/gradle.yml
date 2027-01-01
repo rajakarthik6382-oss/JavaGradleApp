@@ -30,7 +30,8 @@ jobs:
 
       - name: Build Java application
         run: ./gradlew build
-        - name: Upload JAR artifact
+
+      - name: Upload JAR artifact
         uses: actions/upload-artifact@v4
         with:
           name: JavaGradleApp
